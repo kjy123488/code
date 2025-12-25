@@ -1,0 +1,342 @@
+			.All{
+				display: flex;flex-direction: column;
+			}
+			.top{
+				display: flex;
+				justify-content: space-between;
+			}
+			.top a{
+				font-size: 12px;
+				color: #1f1f1f;
+				text-decoration: none;
+			}
+			.top a:hover{
+				color: #ff5000;
+			}
+			.top span{
+				font-size: 12px;
+			}
+			.top2{
+				display: flex;
+				margin-top: 20px;
+				margin-bottom: 20px;
+				justify-content: space-between;
+			}
+			.top2 a{
+				color: #666;
+				text-decoration: none;
+				padding: 14px;
+				margin-right: 10px;
+			}
+			.top2 a:active{
+				border-bottom:3px #eb002a solid;
+				color: #eb002a;
+			}
+			.top2 a:hover{
+				color: #eb002a;
+			}
+			.maintop{
+				position: relative;
+			}
+			.jianleft{
+				position: absolute;
+				width: 40px;
+				height: auto;
+				left: 10px;
+				top: 50%;
+				transform: translateY(-50%);
+				display: none;
+			}
+			.jianright{
+				position: absolute;
+				width: 40px;
+				height: auto;
+				display: none;
+				right: 10px;
+				top: 50%;
+				transform: translateY(-50%);
+			}
+			.photo{
+				display: flex;
+				justify-content: center;
+				
+			}
+			.photo1{
+				display: flex;
+				position: relative;
+				flex-direction: column;
+				margin: 20px;
+				width: 160px;
+				height: 224px;
+				top: 0;
+				left: 0;
+			}
+			.mubu{
+				position: absolute;
+				background-color: rgba(171, 171, 170,0.3);
+				width: 160px;
+				height: 224px;
+				 opacity: 0;
+				 transition:opacity 0.5s;
+			}
+			.mubu span{
+				display: block;
+				cursor: pointer;
+				overflow: hidden;
+				text-overflow: ellipsis;
+				white-space: nowrap;
+				line-height: 24px;
+				font-size: 12px;
+			}
+			.photo1:hover .mubu
+			{
+				opacity: 1;
+			}
+			
+			.buy{
+				height: 40px;
+				background-color: #eb002a;
+				text-align: center;
+				
+			}
+			.maintopphoto{
+				position: absolute;
+			}
+			.choose{
+				display: flex;
+				justify-content: center;
+				width: 100%;
+			}
+			.choose li{
+				list-style: none;
+				width: 100%;
+				line-height: 22px;
+				padding: 18px 0;
+				border-bottom: 1px #e5e5e5 dotted;
+				    border-bottom-width: 1px;
+				    border-bottom-style: dotted;
+				    border-bottom-color: rgb(229, 229, 229);
+					margin: 0;
+			}
+			.choose1{
+				display: flex;
+				flex-direction: column;
+				flex: 0 0 20%;
+				margin: 20px;
+			}
+			.rank1{
+				position: relative;
+				cursor: pointer;
+			}
+			.zoo2{
+				display: none;
+			}
+			.buynow{
+				display: none;
+				text-decoration: none;
+				text-align: center;
+				background-color: #eb002a;
+				color: #1f1f1f;
+			}
+			.rank1:hover .zoo2{
+				display: block;
+			}
+			.rank1:hover .buynow{
+				display: block;
+			}
+			.rank2{
+				position: relative;
+				cursor: pointer;
+			}
+			.afd3{
+				display: none;
+			}
+			.rank2:hover .afd3
+			{
+				display: block;
+			}
+			.rank2:hover .buynow{
+				display: block;
+			}
+			.rank3{
+				position: relative;
+				cursor: pointer;
+			}
+			.dxjz{
+				display: none;
+			}
+			.rank3:hover .dxjz
+			{
+				display: block;
+			}
+			.rank3:hover .buynow{
+				display: block;
+			}
+			.rank4{
+				position: relative;
+				cursor: pointer;
+			}
+			.nm{
+				display: none;
+			}
+			.rank4:hover .nm
+			{
+				display: block;
+			}
+			.rank4:hover .buynow{
+				display: block;
+			}
+			.rank5{
+				position: relative;
+				cursor: pointer;
+			}
+			.crhd{
+				display: none;
+			}
+			.rank5:hover .crhd
+			{
+				display: block;
+			}
+			.rank5:hover .buynow{
+				display: block;
+			}
+			.choose2{
+				display: flex;
+				flex-direction: column;
+				flex: 0 0 20%;
+				margin: 20px;
+			}
+			.address{
+				margin-left: 10px;
+				    color: #3e3e3e;
+				    float: left;
+				    width: 70%;
+				    cursor: pointer;
+				    font-size: 14px;
+					overflow: hidden;
+					white-space: nowrap; 
+					text-overflow: ellipsis;
+			}
+			.detailaddress{
+				display: block;
+				    width: 60%;
+				    padding-left: 18px;
+				    color: #888;
+					 font-size: 10px;
+					 overflow: hidden; 
+					 white-space: nowrap;
+					 text-overflow: ellipsis;
+					}
+			
+			.address1:hover::before
+			{
+							content: '选座';
+							text-decoration: none;
+							text-align: center;
+							float: right;
+							padding: 0 5px;
+							margin-left: 5px;
+							background-color: #eb002a;
+							color: #fff;
+			}
+			.choose3{
+				display: flex;
+				flex-direction: column;
+				flex: 0 0 20%;
+				margin: 20px;
+			}
+			.vidio{
+				width: 140px;
+				height: 100px;
+				margin-top: 20px;
+				margin-left: 20px;
+			}
+			.start{
+				position: absolute;
+				left: 25px;
+				bottom: 15px;
+			}
+			.last{
+				width: 645px;
+				float: left;
+			}
+			.calendar{
+				width: 424px;
+				height: 400px;
+			}
+			.calendar-year{
+				    color: #333;
+					text-align: center;
+					font-size: 18px;
+					line-height: 38px;
+					background-color: #666;
+			}
+			.calendar-week{
+				display: grid;
+				grid-template-columns: repeat(7,1fr);
+				color: #3e3e3e;
+				margin-left: 37px;
+				background-color: #666;
+			}
+			.week{
+				font-size: 14px;
+				list-style: none;
+				height: 40px;
+				line-height: 40px;
+				width: 50px;
+			}
+			.day{
+				width: 40px;
+				height: 40px;
+				color: #a0a0a0;
+				margin: 0 5px;
+				text-align: center;
+			}
+			.calendar-day{
+				display: grid;
+				grid-template-columns: repeat(7,1fr);
+				background-color: #e5e5e5;
+				margin-left: 37px;
+				
+			}
+			.footall{
+				background-color: #2b2b2b;
+			    text-align: center;
+			}
+			.footone{
+				display: flex;
+				text-align: center;
+			}
+			.footone li{
+				font-size: 12px;
+				color: #9a9a9a; ;
+				
+			}
+			.footone1{
+				  text-align: center;
+				   display: flex;
+				   flex-direction: column;
+			}
+			.footone1 span {
+				color:whitesmoke;
+				 width: 100%;
+				 color: #9a9a9a;
+				 font-size: 12px;
+				 
+				
+			}
+			.foottwo a{
+				font-size: 10px;
+				text-decoration: none;
+				color: #9a9a9a;
+			}
+			.foottwo a:hover{
+				text-decoration: underline;
+			}
+			.foottwo b{
+				color:whitesmoke;
+			}
+			.foottwo p{
+				font-size: 10px;
+					color: #9a9a9a;
+				}
